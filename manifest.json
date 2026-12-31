@@ -100,5 +100,8 @@
                  ],
     "logo":  "https://nodez0.github.io/90s-vault/logo.png",
     "background":  "https://nodez0.github.io/90s-vault/background.png",
-    "stremioAddonsConfig":  null
+    "stremioAddonsConfig":  {
+                                "signature":  "eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..g-qn0Z9pILxt8mUDHdJBDQ.NrrnOBLAehZiaHUJ5t3nKJRtsj2IAN8Sz_KPp5BV8tBksHUi_Cm2gmN-_8cUxqbUi7jZ9JJtjZSKF54jBDNLIcCdPzZsdHDKSVnNtpxIaoU0muMaWSkYJUwlseK20TZg._zWnp7P8zM-18s2ILSFh1A",
+                                "issuer":  "https://stremio-addons.net"
+                            }
 }
